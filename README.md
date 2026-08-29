@@ -3,7 +3,7 @@
 Data Science & AI enthusiast based in Bengaluru, building ML-powered apps and data-driven solutions.
 
 - 🔭 Currently working on machine learning and data analysis projects
-- 🌱 Learning: [add what you're currently learning]
+- 🌱 Learning: Ai Engineer Course 
 - 💬 Ask me about: Python, SQL, Machine Learning, Statistics, Power BI, Tableau
 - 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/vidadhalapremkumarreddy/)
 
